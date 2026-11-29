@@ -8,6 +8,8 @@
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
 
+**Superseded (29 Nov 2026):** since 27 Nov 2026 the entries A332101 and A078607 link Mehdi-Nezhad and Rahimi, arXiv:2611.28637, whose Remark 10 proves that n = 777451915729368 is an exception and determines all exceptions below 0.69 * 10^399. This repository remains as an independent check of that first exception; nothing from it will be submitted. See [PRIOR-ART.md](PRIOR-ART.md).
+
 ## Definition
 
 For n >= 0, A332101(n) is the least positive m such that m^n <= sum_{1 <= j < m} j^n; an empty sum is zero and j^0 = 1. The offset is 0. For n >= 1, A078607(n) is the least positive k such that 2k^n > (k+1)^n.
