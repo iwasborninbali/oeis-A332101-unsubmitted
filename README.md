@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A332101](https://oeis.org/A332101), formula a(n) = A078607(n) + 2 fails at n = 777451915729368: **candidate** (2026-11-15: owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded). Certificate: complete.
+- [A332101](https://oeis.org/A332101), formula a(n) = A078607(n) + 2 fails at n = 777451915729368: **superseded** (2026-11-29: the live entries (A332101 #50, A078607 #46, both of 27 Nov 2026) now link Mehdi-Nezhad and Rahimi, arXiv:2611.28637, whose Remark 10 proves the exception at n = 777451915729368 and more; read by the guide on 29 Nov 2026; nothing of ours to add). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
