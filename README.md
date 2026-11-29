@@ -1,7 +1,7 @@
 # OEIS A332101: value at a possible exception (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 28 Nov 2026).
+**OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
 - [A332101](https://oeis.org/A332101), formula a(n) = A078607(n) + 2 fails at n = 777451915729368: **candidate** (2026-11-15: owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded). Certificate: complete.
 
